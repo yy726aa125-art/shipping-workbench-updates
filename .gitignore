@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pem
+*.key
+.env
+layouts.json
+template.xlsx
+pallet_template.xlsx
+delivery_order_template.xlsx
+release_pass_template.docx
+samples/
+samples-*/
+*.zip
